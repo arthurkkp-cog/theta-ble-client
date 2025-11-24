@@ -1,6 +1,7 @@
 import { NativeModules } from 'react-native';
 import { ThetaDevice } from '../../theta-device';
-import { CameraStatusCommand, PluginControl, PluginPowerStatusEnum } from '../../service';
+import type { PluginControl } from '../../service';
+import { CameraStatusCommand, PluginPowerStatusEnum } from '../../service';
 
 describe('Plugin Control', () => {
   const devId = 99;

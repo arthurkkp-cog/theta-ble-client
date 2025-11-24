@@ -2,7 +2,8 @@ import { NativeModules } from 'react-native';
 import { NativeEventEmitter_addListener } from '../../__mocks__/react-native';
 import type { BaseNotify } from '../../theta-device/notify';
 import { ThetaDevice } from '../../theta-device';
-import { CameraStatusCommand, PluginControl, PluginPowerStatusEnum } from '../../service';
+import type { PluginControl } from '../../service';
+import { CameraStatusCommand, PluginPowerStatusEnum } from '../../service';
 
 describe('setPluginControlNotify', () => {
   const devId = 1;
