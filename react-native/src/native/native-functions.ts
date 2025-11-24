@@ -1,5 +1,5 @@
+import type { EmitterSubscription } from 'react-native';
 import {
-  EmitterSubscription,
   NativeEventEmitter,
   NativeModules,
 } from 'react-native';

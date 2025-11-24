@@ -1,5 +1,6 @@
 import { NativeModules } from 'react-native';
-import { BaseNotify, ThetaDevice } from '../../theta-device';
+import type { BaseNotify } from '../../theta-device';
+import { ThetaDevice } from '../../theta-device';
 import { BleServiceEnum, WlanControlCommandV2 } from '../../service';
 import { NativeEventEmitter_addListener } from '../../__mocks__/react-native';
 
